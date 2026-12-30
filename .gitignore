@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# service worker generado
+/public/sw.js
+/public/sw.js.map
+/public/swe-worker-*.js
+
+!.env.example
+supabase/.temp
+supabase/.branches
